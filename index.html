@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner With EL-SHADDAI 2ND CHURCH OF PAUL</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #F4EFEA; /* Beige */
+      color: #2F3E3E;
+      -webkit-tap-highlight-color: transparent; /* removes mobile highlight bounce */
+    }
+
+    .page-container {
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1100px;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      background-color: #ffffff;
+      transition: all 0.3s ease;
+    }
+
+    /* LEFT PANEL */
+    .left-panel {
+      flex: 1;
+      background: linear-gradient(135deg, #4F7C7A, #C26A5A);
+      color: #ffffff;
+      padding: 50px 35px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .left-panel h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .left-panel p {
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .left-panel .highlight {
+      margin-top: 25px;
+      padding: 18px;
+      background-color: rgba(255,255,255,0.15);
+      border-left: 4px solid #F4EFEA;
+      border-radius: 10px;
+      font-style: italic;
+    }
+
+    /* RIGHT PANEL */
+    .right-panel {
+      flex: 1;
+      padding: 50px 35px;
+      background-color: #ffffff;
+      transition: all 0.3s ease;
+    }
+
+    .logo {
+      display: block;
+      margin: 0 auto 20px auto;
+      max-width: 140px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #4F7C7A;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 35px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin: 10px 0 5px;
+      font-weight: 600;
+    }
+
+    input, textarea {
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      margin-bottom: 15px;
+      background-color: #F9F7F4;
+      transition: all 0.2s ease;
+    }
+
+    /* Press-friendly inputs */
+    input:focus, textarea:focus {
+      border-color: #4F7C7A;
+      box-shadow: 0 0 5px rgba(79,124,122,0.4);
+      outline: none;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      padding: 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #C26A5A; /* Terracotta */
+      color: #ffffff;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    button:active {
+      transform: scale(0.98); /* small press feedback */
+    }
+
+    button:hover {
+      background-color: #A4574A;
+    }
+
+    /* EFT SECTION */
+    .giving-section {
+      margin-top: 45px;
+      padding: 25px;
+      background-color: #F4EFEA;
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .giving-section h2 {
+      color: #4F7C7A;
+      margin-bottom: 15px;
+    }
+
+    .eft-details p {
+      margin: 6px 0;
+      font-size: 15px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 35px;
+      color: #555;
+    }
+
+    .social-icons img {
+      width: 34px;
+      margin: 0 8px;
+      vertical-align: middle;
+    }
+
+    .phone {
+      font-weight: 600;
+      margin-top: 10px;
+      color: #4F7C7A;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .left-panel, .right-panel {
+        padding: 30px 20px;
+      }
+
+      .left-panel {
+        text-align: center;
+      }
+
+      .left-panel h2 {
+        font-size: 26px;
+      }
+
+      .left-panel p, .left-panel .highlight {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-container">
+    <div class="container">
+
+      <!-- LEFT PANEL -->
+      <div class="left-panel">
+        <h2>Church Partnerships</h2>
+        <p>
+          We believe in unity within the Body of Christ. Partnering together
+          strengthens the Church and allows us to serve communities with love
+          and purpose.
+        </p>
+        <p>
+          This form helps us connect with you and understand how you would like
+          to walk with us in ministry.
+        </p>
+        <div class="highlight">
+          “Together, we build, serve, and impact lives.”
+        </div>
+      </div>
+
+      <!-- RIGHT PANEL -->
+      <div class="right-panel">
+        <img src="elshaddai-logo.png" alt="Church Logo" class="logo">
+
+        <h1>EL-SHADDAI 2ND CHURCH OF PAUL</h1>
+        <p class="subtitle">Partnership & Support Form</p>
+
+        <!-- FORM (Formspree) -->
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <label>First Name *</label>
+          <input type="text" name="firstName" required>
+
+          <label>Last Name *</label>
+          <input type="text" name="lastName" required>
+
+          <label>Contact Number *</label>
+          <input type="tel" name="phone" pattern="[0-9]{9}" placeholder="9 digits (no +27)" required>
+
+          <label>Email *</label>
+          <input type="email" name="email" required>
+
+          <label>How would you like to be involved? *</label>
+          <textarea name="message" rows="4" required></textarea>
+
+          <!-- Redirect to thank-you page -->
+          <input type="hidden" name="_redirect" value="thank-you.html">
+
+          <button type="submit">Submit</button>
+        </form>
+
+        <!-- EFT DETAILS -->
+        <div class="giving-section">
+          <h2>EFT / Bank Transfer</h2>
+          <p>If you wish to support the ministry financially, please use the details below:</p>
+
+          <div class="eft-details">
+            <p><strong>Bank:</strong> __________________</p>
+            <p><strong>Account Name:</strong> EL-SHADDAI 2ND CHURCH OF PAUL</p>
+            <p><strong>Account Number:</strong> __________________</p>
+            <p><strong>Branch Code:</strong> __________________</p>
+            <p><strong>Reference:</strong> Partnership / Donation</p>
+          </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+          <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=100086292726258" target="_blank">
+              <img src="facebook.png" alt="Facebook">
+            </a>
+            <a href="https://youtube.com/@elshaddai2ndchurchofpaul787" target="_blank">
+              <img src="youtube.png" alt="YouTube">
+            </a>
+          </div>
+          <div class="phone">Church Contact: +27 123 456 789</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>
